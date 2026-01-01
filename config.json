@@ -1,0 +1,23 @@
+{
+  "rtsp_url": "rtsp://admin:@192.168.100.19:8554/Streaming/Channels/101",
+  "recordings_folder": "recordings",
+  "database_file": "packing_records.db",
+  "logs_folder": "logs",
+  "camera_timeout": 10,
+  "reconnect_attempts": 3,
+  "reconnect_delay": 2,
+  "max_recording_duration": 1800,
+  "resi_prefix": "JX",
+  "video_width": 1280,
+  "video_height": 720,
+  "video_fps": 30,
+  "enable_debug": true,
+  "headless_mode": true,
+  "ffmpeg_path": "ffmpeg",
+  "use_ffmpeg": true,
+  "rtsp_transport": "tcp",
+  "audio_enabled": true,
+  "audio_warning_file": "sounds/warning.wav",
+  "audio_success_file": "sounds/success.wav",
+  "audio_start_file": "sounds/start.wav"
+}
